@@ -4,19 +4,19 @@
   "game": {
     "label": "GTA:SA Game Data (Lite)",
     "required": true,
-    "totalBytes": 119637690,
+    "totalBytes": 716239897,
     "packages": [
       {
         "id": "gamedata-lite",
         "label": "精简版 (lite)",
-        "bytes": 119637690,
-        "sha256": "2d224f0d82d3686d7f221b89925e969d84cd47b9f1184432a0085bae332f6e28",
+        "bytes": 716239897,
+        "sha256": "eb7c077c2e1c6380d1edb5d693e077ce339db57d1d0fd92c94dd8c4a7ad33387",
         "chunks": [
           {
             "index": 0,
             "url": "https://github.com/ahmazuqi/prestige-gamedata/releases/download/gamedata-lite-v1/gamedata-lite.zip",
-            "bytes": 119637690,
-            "sha256": "2d224f0d82d3686d7f221b89925e969d84cd47b9f1184432a0085bae332f6e28"
+            "bytes": 716239897,
+            "sha256": "eb7c077c2e1c6380d1edb5d693e077ce339db57d1d0fd92c94dd8c4a7ad33387"
           }
         ]
       }
